@@ -1,1 +1,1 @@
-# fullstack-open-part0
+# full-stack-open-exercises
